@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WowoClean</title>
+</head>
+<body>
+
+<h1>WowoClean - Data Container</h1>
+
+<h2>Total Muatan: <span id="total">0</span> kg</h2>
+
+<div id="data"></div>
+
+<h2>Tambah Container</h2>
+
+<form id="form">
+    <input type="text" id="container_id" placeholder="Container ID"><br>
+    <small id="err_id" style="color:red"></small><br>
+
+    <input type="text" id="waste_type" placeholder="Waste Type"><br>
+    <small id="err_type" style="color:red"></small><br>
+
+    <input type="number" id="weight_kg" placeholder="Weight (kg)"><br>
+    <small id="err_weight" style="color:red"></small><br>
+
+    <button type="submit">Tambah</button>
+</form>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
